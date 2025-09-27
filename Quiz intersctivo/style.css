@@ -1,0 +1,40 @@
+/* style.css */
+
+body {
+    background-color: #f8f9fa; /* Color de fondo claro */
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    max-width: 700px; /* Limita el ancho del contenido */
+}
+
+#quiz-container {
+    border-radius: 10px; /* Bordes redondeados */
+}
+
+.list-group-item {
+    cursor: pointer; /* Indica que la opción es clickeable */
+    transition: background-color 0.3s;
+    margin-bottom: 5px;
+    border-radius: 5px !important; /* Para que Bootstrap lo respete */
+}
+
+.list-group-item:hover {
+    background-color: #e9ecef; /* Color al pasar el ratón */
+}
+
+/* Clases para mostrar el feedback (se añaden con JS) */
+.correct {
+    background-color: #d4edda !important; /* Verde claro */
+    border-color: #c3e6cb !important;
+    color: #155724 !important;
+    font-weight: bold;
+}
+
+.incorrect {
+    background-color: #f8d7da !important; /* Rojo claro */
+    border-color: #f5c6cb !important;
+    color: #721c24 !important;
+    font-weight: bold;
+}
